@@ -2,12 +2,14 @@
   <img src="assets/banner.svg" alt="Sagittarix. Private apps for adults. Dark glass, neon, no cloud." width="100%">
 </p>
 
-**Sagittarix** is a private ecosystem of apps for adults. Every app installs on its own, but they share one look and one local database, and your data stays on your devices.
+I build apps for Windows and Android, mostly in Flutter. I like dark interfaces with a bit of neon, and software that keeps your data on your own devices.
+
+### Sagittarix
+
+The main project here: a private ecosystem of apps for adults. Every app installs on its own, but they share one look and one local database.
 
 > [!WARNING]
-> Everything here is 18+. The repositories are private and the installers are not published.
-
-### The apps
+> Sagittarix is 18+. Its repositories are private and the installers are not published.
 
 <p align="center">
   <img src="assets/puppy.svg" width="296" alt="sagitt.puppy: tasks, streaks and training with XP, trophies and a shop. Windows, Android.">
